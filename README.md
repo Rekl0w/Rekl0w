@@ -8,8 +8,6 @@ I'm a software engineer in Turkey. I build and ship mobile apps under REKL0W, an
 
 ## Apps
 
-All of them are on Google Play, and most are on the App Store too.
-
 <table>
   <tr>
     <td align="center" width="25%">
