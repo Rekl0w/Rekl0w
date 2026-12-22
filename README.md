@@ -99,10 +99,7 @@ Eleven apps, all on Google Play and ten of them on the App Store too.
 **Merged contributions**
 
 - [PrimeReact](https://github.com/primefaces/primereact/pulls?q=is%3Apr+is%3Amerged+author%3ARekl0w): 40+ pull requests, mostly component bug fixes
-- [React](https://github.com/react/react/pull/29725): dependency update for CVE-2024-29415
-- [shadcn/ui](https://github.com/shadcn-ui/ui/pull/4215): chart tooltip fix for zero values
-- [Node.js](https://github.com/nodejs/node/pull/53881): `localStorage` and `sessionStorage` docs
-- [react.dev](https://github.com/reactjs/react.dev/pulls?q=is%3Apr+is%3Amerged+author%3ARekl0w): documentation fixes
+- Also merged in [React](https://github.com/react/react/pull/29725), [Node.js](https://github.com/nodejs/node/pull/53881), [shadcn/ui](https://github.com/shadcn-ui/ui/pull/4215), [PrimeVue](https://github.com/primefaces/primevue/pull/5672) and [react.dev](https://github.com/reactjs/react.dev/pulls?q=is%3Apr+is%3Amerged+author%3ARekl0w)
 
 ## Stack
 
