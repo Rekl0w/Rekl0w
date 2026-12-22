@@ -8,7 +8,7 @@ I'm a software engineer in Turkey. I build and ship mobile apps under REKL0W, an
 
 ## Apps
 
-Eleven apps, all on Google Play and ten of them on the App Store too.
+All of them are on Google Play, and most are on the App Store too.
 
 <table>
   <tr>
